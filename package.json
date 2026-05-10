@@ -8,13 +8,13 @@
     "@testing-library/user-event": "^12.1.10",
     "framer-motion": "^3.5.2",
     "jquery": "^3.5.1",
-    "node-sass": "^5.0.0",
     "popmotion": "^9.1.0",
     "popper.js": "^1.16.1",
     "react": "^17.0.1",
     "react-dom": "^17.0.1",
     "react-router-dom": "^5.2.0",
     "react-scripts": "4.0.2",
+    "sass": "^1.99.0",
     "styled-components": "^5.2.1",
     "web-vitals": "^1.0.1"
   },
@@ -42,5 +42,10 @@
       "last 1 safari version"
     ]
   },
-  "homepage": "http://paolambia.fr"
+  "homepage": "http://paolambia.fr",
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@types/react-router-dom": "^5.3.3"
+  }
 }

@@ -10,8 +10,9 @@ const Resume = () => {
 
         icon.forEach(link => {
             link.addEventListener('mouseover', (e) => {
-                let attrX = e.offsetX - 20;
-                let attrY = e.offsetY - 13;
+                const mouseEvent = e as MouseEvent;
+                let attrX = mouseEvent.offsetX - 20;
+                let attrY = mouseEvent.offsetY - 13;
 
                 link.style.transform = `translate(${attrX}px, ${attrY}px)`;
             })

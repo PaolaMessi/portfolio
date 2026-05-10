@@ -32,7 +32,6 @@ const Home = () => {
     
     return (
       <>
-            
         <motion.div
           initial="initial"
           animate="visible"
