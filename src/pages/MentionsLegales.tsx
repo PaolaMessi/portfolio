@@ -30,7 +30,7 @@ const MentionsLegales =()=> {
                 
                 <h4 >2. Présentation et principe :</h4>
                 
-                <p >Est désigné ci-après : <span>Utilisateur</span>, tout internaute se connectant et utilisant le site surnommé : <a href="http://www.paolambia.github.io/CV_MBIA" alt="site" target="_blank" rel="noreferrer">www.paolambia.github.io/CV_MBIA</a>.<br />
+                <p >Est désigné ci-après : <span>Utilisateur</span>, tout internaute se connectant et utilisant le site surnommé : <a href="http://www.paolambia.github.io/CV_MBIA" target="_blank" rel="noreferrer">www.paolambia.github.io/CV_MBIA</a>.<br />
                 Le site <span>www.paolambia.github.io/CV_MBIA</span><span> </span>regroupe un ensemble de services, dans l'état,  mis à la disposition des utilisateurs. Il est ici précisé que ces derniers doivent rester courtois et faire preuve de bonne foi tant envers les autres utilisateurs qu'envers le webmaster du site www.paolambia.github.io/CV_MBIA. Le site www.paolambia.github.io/CV_MBIA est mis à jour régulièrement par MBIA MESSI Paola.<br />
                 Paola MBIA MESSI s’efforce de fournir sur le site www.paolambia.github.io/CV_MBIA des informations les plus précises possibles (sous réserve de modifications apportées depuis leur mise en ligne), mais ne saurait garantir l'exactitude, la complétude et l'actualité des informations diffusées sur son site, qu’elles soient de son fait ou du fait des tiers partenaires qui lui fournissent ces informations. En conséquence, l'utilisateur reconnaît utiliser ces informations données (à titre indicatif, non exhaustives et susceptibles d'évoluer) sous sa responsabilité exclusive.</p>
                 

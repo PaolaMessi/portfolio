@@ -34,7 +34,7 @@ const variants = {
   };
 
 const MyProject = () => {
-  const { id } = useParams();
+  const { id } = useParams<{ id: string }>();
   const [resultPost, setResultPost] = useState({ mySearchPost1: projectsData });
   const history = useHistory();
 
